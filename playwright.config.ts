@@ -1,4 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
+// connect to github actions 
+
+
 
 export default defineConfig({
   testDir: "./tests",
